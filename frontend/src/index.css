@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f2f4f5;
+  --color-ink: #212629;
+  --color-steel: #0e5460;
+  --color-amber: #db8b2d;
+  --color-mist: #c8d0d3;
+  --font-display: "Archivo Black", sans-serif;
+  --font-sans: "IBM Plex Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+body {
+  @apply bg-paper text-ink font-sans;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

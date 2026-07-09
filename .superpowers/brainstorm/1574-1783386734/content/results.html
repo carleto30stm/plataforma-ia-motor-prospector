@@ -1,0 +1,63 @@
+<h2>Vista de prospectos: tabla rankeada + expediente expandible</h2>
+<p class="subtitle">Diseñada para decenas o cientos de empresas. La regla del proyecto: nunca un score pelado — cada afinidad se abre en su cadena de razonamiento. ¿Funciona este esquema?</p>
+
+<div class="mockup">
+  <div class="mockup-header">Workspace: MES Argentina — Corrida del 06/07 · 87 empresas</div>
+  <div class="mockup-body">
+    <div style="display:flex; gap:8px; margin-bottom:10px">
+      <input class="mock-input" placeholder="Filtrar por nombre o ubicación…" style="flex:1">
+      <button class="mock-button">Prioridad: Todas ▾</button>
+      <button class="mock-button">Confianza: Todas ▾</button>
+    </div>
+
+    <div style="border:1px solid #ccc; border-radius:6px; overflow:hidden; font-size:13px">
+      <div style="display:grid; grid-template-columns: 60px 1fr 160px 110px 90px; gap:8px; padding:8px 12px; background:#eee; font-weight:bold">
+        <div>Afinidad</div><div>Empresa</div><div>Ubicación</div><div>Prioridad</div><div>Confianza</div>
+      </div>
+
+      <div style="display:grid; grid-template-columns: 60px 1fr 160px 110px 90px; gap:8px; padding:8px 12px; border-top:1px solid #ddd">
+        <div><b>91</b></div><div>Metalúrgica Sur SRL</div><div>Quilmes, Bs. As.</div><div>⬤ ALTA</div><div>Alta</div>
+      </div>
+
+      <!-- fila expandida: el expediente -->
+      <div style="border-top:1px solid #ddd; background:#fafafa">
+        <div style="display:grid; grid-template-columns: 60px 1fr 160px 110px 90px; gap:8px; padding:8px 12px">
+          <div><b>84</b></div><div><b>Alimentos del Plata ▾</b></div><div>Rosario, Santa Fe</div><div>⬤ ALTA</div><div>Media</div>
+        </div>
+        <div style="margin:0 12px 12px 72px; padding:12px; border-left:3px solid #888; background:#fff">
+          <p class="label">Por qué 84 puntos</p>
+          <p>✔ Probablemente fabrica internamente <small>(+30 · confianza alta · 2 evidencias)</small><br>
+             ✔ Usa materias primas perecederas <small>(+30 · confianza alta · 1 evidencia)</small><br>
+             ✔ Podría sufrir problemas de trazabilidad <small>(+24 · confianza media · 1 evidencia)</small></p>
+          <p class="label" style="margin-top:8px">Evidencia</p>
+          <p><small>「Contamos con dos líneas de producción propias」 — alimentosdelplata.com.ar · 06/07/2026<br>
+          「Av. Circunvalación km 4, Rosario」 — Google Maps · 06/07/2026</small></p>
+          <p style="margin-top:8px"><small><i>Explicación del razonamiento: encaja fuerte en manufactura de alimentos con producción propia…</i></small></p>
+        </div>
+      </div>
+
+      <div style="display:grid; grid-template-columns: 60px 1fr 160px 110px 90px; gap:8px; padding:8px 12px; border-top:1px solid #ddd">
+        <div>62</div><div>Textil Norte SA</div><div>Córdoba</div><div>◐ MEDIA</div><div>Media</div>
+      </div>
+      <div style="display:grid; grid-template-columns: 60px 1fr 160px 110px 90px; gap:8px; padding:8px 12px; border-top:1px solid #ddd; color:#999">
+        <div>31</div><div>Distribuidora Andina</div><div>Mendoza</div><div>○ BAJA</div><div>Baja</div>
+      </div>
+    </div>
+    <p style="margin-top:8px"><small>… 83 empresas más (scroll virtual)</small></p>
+  </div>
+</div>
+
+<div class="options">
+  <div class="option" data-choice="tabla-ok" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content"><h3>Sí, tabla + fila expandible</h3><p>El expediente se abre en el lugar, sin salir del ranking.</p></div>
+  </div>
+  <div class="option" data-choice="panel-lateral" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content"><h3>Prefiero panel lateral</h3><p>Click en una empresa abre un panel a la derecha con el expediente completo; la tabla queda visible.</p></div>
+  </div>
+  <div class="option" data-choice="pagina-detalle" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content"><h3>Prefiero página de detalle</h3><p>Cada empresa tiene su propia página con todo el razonamiento. Más espacio, un click más.</p></div>
+  </div>
+</div>

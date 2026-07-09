@@ -1,0 +1,15 @@
+{
+  "name": "playwright-worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "SearchProvider worker (WEB/MAPS) for the Prospector Core, over REST. See docs/decisions/0002-playwright-worker-rest-first.md",
+  "scripts": {
+    "start": "node src/server.js",
+    "postinstall": "playwright install chromium"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "playwright": "^1.44.0"
+  }
+}

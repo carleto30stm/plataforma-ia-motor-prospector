@@ -1,0 +1,55 @@
+<h2>¿Cómo se navega la aplicación?</h2>
+<p class="subtitle">El viaje tiene un orden obligatorio (entender antes de prospectar). La pregunta es cómo lo hacemos sentir. Hacé click en la opción que prefieras.</p>
+
+<div class="options">
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Wizard lineal (recomendada)</h3>
+      <p>Un paso por pantalla con un stepper arriba. El orden del journey es la estructura misma de la app.</p>
+      <div class="mockup">
+        <div class="mockup-header">Paso 2 de 4</div>
+        <div class="mockup-body">
+          <div class="mock-nav">① Workspace ─── <b>② Conocimiento</b> ─── ③ Entendimiento ─── ④ Prospectos</div>
+          <div class="placeholder" style="margin-top:12px">Subí tus documentos (business, pain-points, casos de éxito…)</div>
+          <div style="margin-top:12px; text-align:right"><button class="mock-button">Analizar →</button></div>
+        </div>
+      </div>
+      <p><small>Pro: imposible saltarse el orden; simple de construir. Contra: revisar corridas viejas requiere un acceso aparte ("Historial").</small></p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Sidebar por workspace</h3>
+      <p>Navegación lateral con secciones que se desbloquean a medida que avanzás. Más app clásica.</p>
+      <div class="mockup">
+        <div class="mockup-header">Workspace: MES Argentina</div>
+        <div class="mockup-body">
+          <div style="display:flex; gap:12px">
+            <div class="mock-sidebar">✔ Conocimiento<br>✔ Entendimiento<br><b>▶ Prospección</b><br>🔒 Estrategia</div>
+            <div class="mock-content">Corridas de prospección<br><div class="placeholder">Lista de corridas con fecha y # de empresas</div></div>
+          </div>
+        </div>
+      </div>
+      <p><small>Pro: historial y revisita naturales; escala a futuras secciones (Outreach). Contra: más piezas para v1.</small></p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>Una sola página con etapas</h3>
+      <p>Todo en una página larga: cada etapa se expande cuando la anterior termina.</p>
+      <div class="mockup">
+        <div class="mockup-body">
+          <div class="placeholder">▼ 1. Conocimiento (completado)</div>
+          <div class="placeholder">▼ 2. Entendimiento — ICP generado (completado)</div>
+          <div class="placeholder" style="border:2px solid #888">▶ 3. Prospectos — corriendo…</div>
+        </div>
+      </div>
+      <p><small>Pro: todo el razonamiento visible en un scroll. Contra: se vuelve larguísima con 20 empresas; historial incómodo.</small></p>
+    </div>
+  </div>
+</div>
